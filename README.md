@@ -1,6 +1,4 @@
-# A2ASystem
-
-A locally-hosted, multi-agent knowledge assistant built on **Google's Agent-to-Agent (A2A) protocol** and **LangGraph**, running entirely on a single consumer GPU via **vLLM**. It is being adapted into a **Traditional Chinese (Taiwan)** sales and financing assistant.
+A locally-hosted, multi-agent knowledge assistant built on **Google's Agent-to-Agent (A2A) protocol** and **LangGraph**, running entirely on a single consumer GPU via **vLLM**, or Gemini's API. It is being adapted into a **Traditional Chinese (Taiwan)** sales and financing assistant.
 
 ## About
 
